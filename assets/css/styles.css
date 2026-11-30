@@ -2624,7 +2624,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ---------- واکنش‌گرای ارتقا ---------- */
-@media (max-width: 1023px) and (min-width: 761px) {
+@media (max-width: 1024px) and (min-width: 761px) {
   .svc-grid { grid-template-columns: 1fr; }
   .svc { display: grid; grid-template-columns: 0.85fr 1.15fr; }
   .svc-media {
@@ -2655,6 +2655,7 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 760px) {
+  .svc-grid { grid-template-columns: 1fr; }
   .work-grid { grid-template-columns: 1fr; }
   .case--wide .case-btn { flex-direction: column; }
   .case--wide .case-media {
@@ -2777,6 +2778,89 @@ img { max-width: 100%; display: block; }
   .work-frame .work-bar { padding: 2px 2px 12px; }
   .work-frame .work-grid,
   .work-frame .work-grid[data-count="1"] { grid-template-columns: 1fr; }
+}
+
+/* ---------- کلید زبان ---------- */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: var(--white);
+  flex: none;
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--muted-2);
+  transition: background-color 0.18s, color 0.18s;
+}
+
+.lang-btn:hover { color: var(--ink); }
+
+.lang-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (min-width: 901px) {
+  .lang-switch { margin-inline-start: 12px; }
+}
+
+/* ---------- اصلاحات LTR ---------- */
+.skip-link {
+  inset-inline-start: auto;
+  left: 50%;
+  transform: translate(-50%, -160%);
+}
+.skip-link:focus { transform: translate(-50%, 0); }
+
+html[dir="ltr"] .nav > a:not(.btn)::after { transform-origin: left; }
+
+html[dir="ltr"] .problems-arrow {
+  transform: scaleX(-1);
+  margin-inline-start: 0;
+  margin-inline-end: 8px;
+}
+
+html[dir="ltr"] .eco-arrow svg { transform: scaleX(-1); }
+
+html[dir="ltr"] .case-cta .ico,
+html[dir="ltr"] .link-arrow .ico,
+html[dir="ltr"] .contact-row .go { transform: scaleX(-1); }
+
+html[dir="ltr"] .case:hover .case-cta .ico { transform: scaleX(-1) translateX(4px); }
+html[dir="ltr"] .contact-row:hover { transform: translateX(3px); }
+html[dir="ltr"] .contact-row:hover .go { transform: scaleX(-1) translateX(-3px); }
+
+html[dir="ltr"] .hero h1 {
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  line-height: 1.24;
+}
+
+html[dir="ltr"] .hero-sub { max-width: 46ch; }
+html[dir="ltr"] .hero-facts dt { font-size: 12.5px; }
+html[dir="ltr"] .eco-chips li { white-space: normal; line-height: 1.5; }
+
+html[dir="ltr"] .svc h3 { font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .lang-switch { margin-inline-start: auto; }
+  .menu-toggle { margin-inline-start: 8px; }
+}
+
+@media (max-width: 380px) {
+  .lang-btn { padding: 6px 7px; font-size: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>هوش‌یار — دستیار هوشمند کسب‌وکارهای کوچک</title>
-  <meta name="description" content="با تحلیل داده، اتوماسیون و ابزارهای هوش مصنوعی، کارهای تکراری کسب‌وکارت را کمتر کن و با اطلاعات دقیق‌تر تصمیم بگیر. مشاوره رایگان ۲۰ دقیقه‌ای." />
+  <meta name="description" content="با تحلیل داده، اتوماسیون و ابزارهای هوش مصنوعی، کارهای تکراری کسب‌وکارت را کمتر کن. مشاوره رایگان ۲۰ دقیقه‌ای." />
   <meta name="theme-color" content="#faf7f0" />
   <meta property="og:title" content="هوش‌یار | ماشین کار می‌کند؛ تو تصمیم می‌گیری." />
-  <meta property="og:description" content="تحلیل داده، اتوماسیون و دستیار هوشمند برای کسب‌وکارهای کوچک. مشاوره رایگان ۲۰ دقیقه‌ای." />
+  <meta property="og:description" content="تحلیل داده، اتوماسیون و دستیار هوشمند برای کسب‌وکارهای کوچک." />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=6" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=8" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316151a'/%3E%3Cpath d='M10 22V10h2.6l6.8 7.4V10H22v12h-2.6l-6.8-7.4V22H10z' fill='%23faf7f0'/%3E%3Ccircle cx='24' cy='24' r='1.6' fill='%23ff7a5c'/%3E%3C/svg%3E" />
 </head>
 <body>
-  <a class="skip-link" href="#main">رفتن به محتوا</a>
+  <a class="skip-link" href="#main" data-i18n="skip">رفتن به محتوا</a>
 
   <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
     <symbol id="i-wa" viewBox="0 0 24 24">
@@ -43,16 +43,6 @@
     <symbol id="i-excel" viewBox="0 0 24 24">
       <rect x="4.2" y="2.8" width="15.6" height="18.4" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/>
       <path d="m8.6 8 6.8 8m0-8-6.8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-    </symbol>
-    <symbol id="i-pbi" viewBox="0 0 24 24">
-      <rect x="3.4" y="3.4" width="17.2" height="17.2" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <rect x="7" y="12" width="2.6" height="5" rx=".8" fill="currentColor"/>
-      <rect x="10.9" y="9" width="2.6" height="8" rx=".8" fill="currentColor"/>
-      <rect x="14.8" y="6.6" width="2.6" height="10.4" rx=".8" fill="currentColor" opacity=".55"/>
-    </symbol>
-    <symbol id="i-notion" viewBox="0 0 24 24">
-      <rect x="3.4" y="3.4" width="17.2" height="17.2" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <path d="M8.2 16.2V7.8l7.6 8.4V7.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
     <symbol id="i-check" viewBox="0 0 24 24">
       <path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -92,7 +82,6 @@
       <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
     </symbol>
 
-    <!-- آیکون‌های اختصاصی هوش‌یار -->
     <symbol id="b-stopwatch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="13.5" r="7.5"/>
       <path d="M12 10v3.8l2.4 1.5"/>
@@ -153,7 +142,6 @@
       <rect x="16.8" y="12.4" width="4.4" height="6.2" rx="2"/>
       <path d="M19 18.6v.4a2.6 2.6 0 0 1-2.6 2.6H13.4"/>
     </symbol>
-
     <symbol id="b-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <ellipse cx="12" cy="5.8" rx="6.8" ry="3"/>
       <path d="M5.2 5.8v12.4c0 1.7 3 3 6.8 3s6.8-1.3 6.8-3V5.8"/>
@@ -166,19 +154,24 @@
 
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="هوش‌یار — خانه">
-        <span class="brand-mark">هوش‌یار<span class="brand-dot">.</span></span>
-        <span class="brand-sub">ابزارهای هوشمند برای کسب‌وکارهای کوچک</span>
+      <a class="brand" href="#home" aria-label="هوش‌یار — خانه" data-i18n-aria="aria.home">
+        <span class="brand-mark" data-i18n="brand.mark">هوش‌یار<span class="brand-dot">.</span></span>
+        <span class="brand-sub" data-i18n="brand.sub">ابزارهای هوشمند برای کسب‌وکارهای کوچک</span>
       </a>
 
-      <nav class="nav" id="mainNav" aria-label="منوی اصلی">
-        <a href="#services">خدمات</a>
-        <a href="#work">نمونه‌ها</a>
-        <a href="#process">فرآیند</a>
-        <a href="#why">چرا هوش‌یار</a>
-        <a href="#faq">پرسش‌ها</a>
-        <a class="btn btn-ghost btn-sm nav-cta" href="#contact" data-contact="general">مشاوره رایگان</a>
+      <nav class="nav" id="mainNav" aria-label="منوی اصلی" data-i18n-aria="aria.menu">
+        <a href="#services" data-i18n="nav.services">خدمات</a>
+        <a href="#work" data-i18n="nav.work">نمونه‌ها</a>
+        <a href="#process" data-i18n="nav.process">فرآیند</a>
+        <a href="#why" data-i18n="nav.why">چرا هوش‌یار</a>
+        <a href="#faq" data-i18n="nav.faq">پرسش‌ها</a>
+        <a class="btn btn-ghost btn-sm nav-cta" href="#contact" data-contact="general"><span data-i18n="nav.cta">مشاوره رایگان</span></a>
       </nav>
+
+      <div class="lang-switch" role="group" aria-label="زبان / Language">
+        <button type="button" class="lang-btn" data-lang="fa" aria-pressed="true">فا</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
 
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="باز کردن منو" type="button">
         <svg class="ico ico-menu" aria-hidden="true"><use href="#i-menu"/></svg>
@@ -189,51 +182,43 @@
 
   <main id="main">
 
-    <!-- ================= HERO ================= -->
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>هوش‌یار · دستیار هوشمند کسب‌وکارهای کوچک</p>
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">هوش‌یار · دستیار هوشمند کسب‌وکارهای کوچک</span></p>
 
-          <h1>
-            کسب‌وکارت را<br />
-            هوشمندتر مدیریت کن؛<br />
-            <span class="soft">نه سخت‌تر.</span>
-          </h1>
+          <h1 data-i18n="hero.h1">کسب‌وکارت را<br />هوشمندتر مدیریت کن؛<br /><span class="soft">نه سخت‌تر.</span></h1>
 
-          <p class="hero-sub">
-            با ابزارهای هوش مصنوعی، تحلیل داده و اتوماسیون، کارهای تکراری را کمتر کن،
-            مشتریانت را بهتر مدیریت کن و با اطلاعات دقیق‌تر تصمیم بگیر.
-          </p>
+          <p class="hero-sub" data-i18n="hero.sub">با ابزارهای هوش مصنوعی، تحلیل داده و اتوماسیون، کارهای تکراری را کمتر کن، مشتریانت را بهتر مدیریت کن و با اطلاعات دقیق‌تر تصمیم بگیر.</p>
 
           <ul class="hero-tags">
-            <li>تحلیل داده</li>
-            <li>اتوماسیون</li>
-            <li>هوش مصنوعی</li>
+            <li data-i18n="hero.tag1">تحلیل داده</li>
+            <li data-i18n="hero.tag2">اتوماسیون</li>
+            <li data-i18n="hero.tag3">هوش مصنوعی</li>
           </ul>
 
           <div class="hero-actions">
-            <a class="btn btn-solid" href="#contact" data-contact="general">مشاوره رایگان ۲۰ دقیقه‌ای</a>
-            <a class="btn btn-ghost" href="#work">مشاهده نمونه‌کارها</a>
+            <a class="btn btn-solid" href="#contact" data-contact="general" data-i18n="hero.cta1">مشاوره رایگان ۲۰ دقیقه‌ای</a>
+            <a class="btn btn-ghost" href="#work" data-i18n="hero.cta2">مشاهده نمونه‌کارها</a>
           </div>
-          <p class="hero-note">ببینیم کدام بخش از کار کسب‌وکارت را می‌توان ساده‌تر کرد.</p>
+          <p class="hero-note" data-i18n="hero.note">ببینیم کدام بخش از کار کسب‌وکارت را می‌توان ساده‌تر کرد.</p>
 
-          <div class="channels" aria-label="راه‌های تماس">
-            <a class="ch" data-ch="whatsapp" href="https://wa.me/989120000000">
-              <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> واتساپ
+          <div class="channels" aria-label="راه‌های تماس" data-i18n-aria="aria.channels">
+            <a class="ch" data-ch="whatsapp" href="https://wa.me/989109612974">
+              <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> <span data-i18n="ch.wa">واتساپ</span>
             </a>
-            <a class="ch" data-ch="telegram" href="https://t.me/hooshyar_demo">
-              <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg> تلگرام
+            <a class="ch" data-ch="telegram" href="https://t.me/+989109612974">
+              <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg> <span data-i18n="ch.tg">تلگرام</span>
             </a>
-            <a class="ch" data-ch="bale" href="https://ble.ir/hooshyar_demo">
-              <svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg> بله
+            <a class="ch" data-ch="bale" href="https://ble.ir/+989109612974">
+              <svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg> <span data-i18n="ch.bale">بله</span>
             </a>
           </div>
 
           <dl class="hero-facts">
-            <div><dt>۲۰ دقیقه</dt><dd>مشاوره رایگان</dd></div>
-            <div><dt>بدون دانش فنی</dt><dd>با زبان خودت حرف می‌زنیم</dd></div>
-            <div><dt>پیشنهاد مکتوب</dt><dd>محدوده، زمان و هزینه</dd></div>
+            <div><dt data-i18n="hero.f1v">۲۰ دقیقه</dt><dd data-i18n="hero.f1l">مشاوره رایگان</dd></div>
+            <div><dt data-i18n="hero.f2v">بدون دانش فنی</dt><dd data-i18n="hero.f2l">با زبان خودت حرف می‌زنیم</dd></div>
+            <div><dt data-i18n="hero.f3v">پیشنهاد مکتوب</dt><dd data-i18n="hero.f3l">محدوده، زمان و هزینه</dd></div>
           </dl>
         </div>
 
@@ -242,15 +227,15 @@
             <div class="dash">
               <div class="dash-bar">
                 <span class="dash-dots"><i></i><i></i><i></i></span>
-                <span class="dash-title">داشبورد فروش</span>
-                <span class="dash-live"><i></i>زنده</span>
+                <span class="dash-title" data-i18n="dash.title">داشبورد فروش</span>
+                <span class="dash-live"><i></i><span data-i18n="dash.live">زنده</span></span>
               </div>
               <img src="assets/img/hero-shot.jpg" alt="" width="1280" height="800" />
             </div>
 
             <div class="float float--kpi">
-              <span class="float-label">فروش این هفته</span>
-              <div class="float-value"><strong>۱۸٫۲ م</strong><em>+۱۲٪</em></div>
+              <span class="float-label" data-i18n="float.kpi">فروش این هفته</span>
+              <div class="float-value"><strong data-i18n="float.value">۱۸٫۲ م</strong><em data-i18n="float.delta">+۱۲٪</em></div>
               <svg class="float-spark" viewBox="0 0 120 34" preserveAspectRatio="none">
                 <path class="spark-line" d="M0 28 L20 22 L40 25 L60 14 L80 18 L100 8 L120 12" />
               </svg>
@@ -258,31 +243,30 @@
 
             <div class="float float--insight">
               <span class="float-icon"><svg class="ico"><use href="#b-bubble"/></svg></span>
-              <p><b>بینش امروز</b><span>پنجشنبه‌ها پرفروش‌ترین روز هفته است.</span></p>
+              <p><b data-i18n="float.insightTag">بینش امروز</b><span data-i18n="float.insight">پنجشنبه‌ها پرفروش‌ترین روز هفته است.</span></p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= VALUE / TOOLS ================= -->
     <section class="eco" id="tools" aria-labelledby="toolsTitle">
       <div class="container">
         <div class="tools-head">
-          <h2 id="toolsTitle">لازم نیست کسب‌وکارت را از نو بسازی.</h2>
-          <p>ابزارهایی را که همین حالا استفاده می‌کنی به هم وصل می‌کنیم تا اطلاعاتت بهتر جریان پیدا کند و کارها با دخالت دستی کمتری انجام شوند.</p>
+          <h2 id="toolsTitle" data-i18n="eco.title">لازم نیست کسب‌وکارت را از نو بسازی.</h2>
+          <p data-i18n="eco.sub">ابزارهایی را که همین حالا استفاده می‌کنی به هم وصل می‌کنیم تا اطلاعاتت بهتر جریان پیدا کند و کارها با دخالت دستی کمتری انجام شوند.</p>
         </div>
 
         <div class="eco-board">
           <div class="eco-col">
-            <span class="eco-col-title">منابع داده</span>
+            <span class="eco-col-title" data-i18n="eco.srcTitle">منابع داده</span>
             <ul class="eco-chips">
-              <li><svg aria-hidden="true"><use href="#i-excel"/></svg>اکسل</li>
-              <li><svg aria-hidden="true"><use href="#i-sheet"/></svg>گوگل شیت</li>
-              <li><svg aria-hidden="true"><use href="#b-db"/></svg>SQL</li>
-              <li><svg aria-hidden="true"><use href="#b-code"/></svg>Python</li>
-              <li><svg aria-hidden="true"><use href="#i-wa"/></svg>واتساپ</li>
-              <li><svg aria-hidden="true"><use href="#i-ig"/></svg>اینستاگرام</li>
+              <li><svg aria-hidden="true"><use href="#i-excel"/></svg><span data-i18n="eco.s1">اکسل</span></li>
+              <li><svg aria-hidden="true"><use href="#i-sheet"/></svg><span data-i18n="eco.s2">گوگل شیت</span></li>
+              <li><svg aria-hidden="true"><use href="#b-db"/></svg><span data-i18n="eco.s3">SQL</span></li>
+              <li><svg aria-hidden="true"><use href="#b-code"/></svg><span data-i18n="eco.s4">Python</span></li>
+              <li><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="ch.wa">واتساپ</span></li>
+              <li><svg aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram</span></li>
             </ul>
           </div>
 
@@ -292,8 +276,8 @@
 
           <div class="eco-core">
             <span class="eco-core-glow" aria-hidden="true"></span>
-            <span class="eco-core-mark">هوش‌یار<span class="brand-dot">.</span></span>
-            <span class="eco-core-sub">پردازش · اتوماسیون · هوش مصنوعی</span>
+            <span class="eco-core-mark" data-i18n="brand.mark">هوش‌یار<span class="brand-dot">.</span></span>
+            <span class="eco-core-sub" data-i18n="eco.coreSub">پردازش · اتوماسیون · هوش مصنوعی</span>
           </div>
 
           <div class="eco-arrow" aria-hidden="true">
@@ -301,32 +285,28 @@
           </div>
 
           <div class="eco-col eco-col--out">
-            <span class="eco-col-title">خروجی برای کسب‌وکار</span>
+            <span class="eco-col-title" data-i18n="eco.outTitle">خروجی برای کسب‌وکار</span>
             <ul class="eco-chips">
-              <li><svg aria-hidden="true"><use href="#b-dashboard"/></svg>داشبورد مدیریتی</li>
-              <li><svg aria-hidden="true"><use href="#b-checklist"/></svg>گزارش روزانه</li>
-              <li><svg aria-hidden="true"><use href="#b-bubble"/></svg>پاسخ خودکار</li>
-              <li><svg aria-hidden="true"><use href="#b-flow"/></svg>پیگیری سفارش</li>
+              <li><svg aria-hidden="true"><use href="#b-dashboard"/></svg><span data-i18n="eco.o1">داشبورد مدیریتی</span></li>
+              <li><svg aria-hidden="true"><use href="#b-checklist"/></svg><span data-i18n="eco.o2">گزارش روزانه</span></li>
+              <li><svg aria-hidden="true"><use href="#b-bubble"/></svg><span data-i18n="eco.o3">پاسخ خودکار</span></li>
+              <li><svg aria-hidden="true"><use href="#b-flow"/></svg><span data-i18n="eco.o4">پیگیری سفارش</span></li>
             </ul>
           </div>
         </div>
 
-        <p class="tools-note">
-          با ابزارهایی مثل Excel، Google Sheets، پیام‌رسان‌ها و سیستم‌های گزارش‌گیری؛
-          بسته به امکانات اتصال هر پلتفرم. نمایش لوگوها به معنای تضمین اتصال مستقیم و بدون محدودیت نیست.
-        </p>
+        <p class="tools-note" data-i18n="eco.note">با ابزارهایی مثل Excel، Google Sheets، پیام‌رسان‌ها و سیستم‌های گزارش‌گیری؛ بسته به امکانات اتصال هر پلتفرم. نمایش لوگوها به معنای تضمین اتصال مستقیم و بدون محدودیت نیست.</p>
       </div>
     </section>
 
-    <!-- ================= PROBLEM ================= -->
     <section class="problems" aria-labelledby="problemsTitle">
       <div class="container problems-grid">
         <div class="problems-copy">
-          <p class="sec-label"><span>۰۱</span>مسئله</p>
-          <h2 id="problemsTitle">اگر این‌ها آشناست،<br />جای درستی هستی.</h2>
-          <p class="problems-note">بیشتر کسب‌وکارهای کوچک با همین چند چیز دست‌وپنجه نرم می‌کنند.</p>
+          <p class="sec-label"><span data-num="01">۰۱</span><span data-i18n="prob.label">مسئله</span></p>
+          <h2 id="problemsTitle" data-i18n="prob.h2">اگر این‌ها آشناست،<br />جای درستی هستی.</h2>
+          <p class="problems-note" data-i18n="prob.note">بیشتر کسب‌وکارهای کوچک با همین چند چیز دست‌وپنجه نرم می‌کنند.</p>
 
-          <p class="promise">ما تکنولوژی نمی‌فروشیم؛ زمان آزادتر، مدیریت ساده‌تر و تصمیم بهتر می‌فروشیم.</p>
+          <p class="promise" data-i18n="prob.promise">ما تکنولوژی نمی‌فروشیم؛ زمان آزادتر، مدیریت ساده‌تر و تصمیم بهتر می‌فروشیم.</p>
 
           <svg class="problems-arrow" viewBox="0 0 80 52" aria-hidden="true">
             <path d="M74 4C56 10 30 18 12 42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -338,54 +318,53 @@
           <li class="pain-card" style="--rot:-1.4deg">
             <span class="pain-top">
               <span class="pain-icon pain-icon--lilac"><svg class="ico" aria-hidden="true"><use href="#b-stopwatch"/></svg></span>
-              <span class="pain-num">۰۱</span>
+              <span class="pain-num" data-num="01">۰۱</span>
             </span>
-            <p>زمان زیادی صرف کارهای تکراری می‌شود.</p>
+            <p data-i18n="prob.p1">زمان زیادی صرف کارهای تکراری می‌شود.</p>
           </li>
           <li class="pain-card" style="--rot:1.1deg">
             <span class="pain-top">
               <span class="pain-icon pain-icon--sky"><svg class="ico" aria-hidden="true"><use href="#b-scatter"/></svg></span>
-              <span class="pain-num">۰۲</span>
+              <span class="pain-num" data-num="02">۰۲</span>
             </span>
-            <p>اطلاعات در چند ابزار مختلف پراکنده است.</p>
+            <p data-i18n="prob.p2">اطلاعات در چند ابزار مختلف پراکنده است.</p>
           </li>
           <li class="pain-card" style="--rot:1.3deg">
             <span class="pain-top">
               <span class="pain-icon pain-icon--mint"><svg class="ico" aria-hidden="true"><use href="#b-checklist"/></svg></span>
-              <span class="pain-num">۰۳</span>
+              <span class="pain-num" data-num="03">۰۳</span>
             </span>
-            <p>پیگیری مشتری و سفارش سخت است.</p>
+            <p data-i18n="prob.p3">پیگیری مشتری و سفارش سخت است.</p>
           </li>
           <li class="pain-card" style="--rot:-1deg">
             <span class="pain-top">
               <span class="pain-icon pain-icon--butter"><svg class="ico" aria-hidden="true"><use href="#b-guess"/></svg></span>
-              <span class="pain-num">۰۴</span>
+              <span class="pain-num" data-num="04">۰۴</span>
             </span>
-            <p>تصمیم‌ها بر اساس حدس است، نه عدد.</p>
+            <p data-i18n="prob.p4">تصمیم‌ها بر اساس حدس است، نه عدد.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ================= SERVICES ================= -->
     <section class="section" id="services">
       <div class="container">
         <div class="sec-head">
           <div>
-            <p class="sec-label"><span>۰۲</span>خدمات</p>
-            <h2>سه راه برای اینکه کسب‌وکارت روان‌تر کار کند.</h2>
+            <p class="sec-label"><span data-num="02">۰۲</span><span data-i18n="svc.label">خدمات</span></p>
+            <h2 data-i18n="svc.title">سه راه برای اینکه کسب‌وکارت روان‌تر کار کند.</h2>
           </div>
-          <p class="sec-sub">از مدیریت اطلاعات و گزارش فروش تا پاسخ‌گویی به مشتریان؛ راهکاری انتخاب کن که یک مشکل واقعی از کسب‌وکارت را حل کند.</p>
+          <p class="sec-sub" data-i18n="svc.sub">از مدیریت اطلاعات و گزارش فروش تا پاسخ‌گویی به مشتریان؛ راهکاری انتخاب کن که یک مشکل واقعی از کسب‌وکارت را حل کند.</p>
         </div>
 
         <div class="svc-grid">
           <article class="svc">
             <div class="svc-media svc-media--mint" aria-hidden="true">
               <div class="mini-dash">
-                <div class="mini-dash-top"><i></i><i></i><i></i><span>فروش هفته</span></div>
+                <div class="mini-dash-top"><i></i><i></i><i></i><span data-i18n="mini.week">فروش هفته</span></div>
                 <div class="mini-kpis">
-                  <div><small>فروش</small><b>۱۲۴٫۵م</b></div>
-                  <div><small>سفارش</small><b>۱٬۸۴۲</b></div>
+                  <div><small data-i18n="mini.sales">فروش</small><b data-i18n="mini.v1">۱۲۴٫۵م</b></div>
+                  <div><small data-i18n="mini.orders">سفارش</small><b data-i18n="mini.v2">۱٬۸۴۲</b></div>
                 </div>
                 <div class="mini-chart">
                   <i style="--h:38%"></i><i style="--h:54%"></i><i style="--h:44%"></i>
@@ -396,18 +375,18 @@
             <div class="svc-body">
               <div class="svc-head">
                 <span class="svc-icon"><svg class="ico" aria-hidden="true"><use href="#b-dashboard"/></svg></span>
-                <span class="row-num">۰۱</span>
+                <span class="row-num" data-num="01">۰۱</span>
               </div>
-              <h3>تحلیل داده و گزارش‌گیری</h3>
-              <p>همیشه بدان کسب‌وکارت چه وضعیتی دارد. فروش، سفارش‌ها و عملکرد کسب‌وکارت را در گزارش‌ها و داشبوردهای ساده ببین.</p>
+              <h3 data-i18n="svc1.title">تحلیل داده و گزارش‌گیری</h3>
+              <p data-i18n="svc1.desc">همیشه بدان کسب‌وکارت چه وضعیتی دارد. فروش، سفارش‌ها و عملکرد کسب‌وکارت را در گزارش‌ها و داشبوردهای ساده ببین.</p>
               <ul class="checks">
-                <li>داشبورد فروش در یک صفحه</li>
-                <li>پرفروش و کم‌فروش</li>
-                <li>گزارش آماده برای تصمیم‌گیری</li>
+                <li data-i18n="svc1.i1">داشبورد فروش در یک صفحه</li>
+                <li data-i18n="svc1.i2">پرفروش و کم‌فروش</li>
+                <li data-i18n="svc1.i3">گزارش آماده برای تصمیم‌گیری</li>
               </ul>
               <div class="svc-actions">
-                <a class="btn btn-sm btn-solid" href="#contact" data-contact="analytics">مشاوره رایگان</a>
-                <a class="link-arrow" href="#work" data-view-project="gym-retention">مشاهده نمونه داشبورد <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="btn btn-sm btn-solid" href="#contact" data-contact="analytics" data-i18n="svc.cta">مشاوره رایگان</a>
+                <a class="link-arrow" href="#work" data-view-project="gym-retention"><span data-i18n="svc1.link">مشاهده نمونه داشبورد</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
           </article>
@@ -415,28 +394,28 @@
           <article class="svc">
             <div class="svc-media svc-media--sky" aria-hidden="true">
               <div class="mini-flow">
-                <span class="wf-node"><i class="wf-dot"></i>فروشگاه</span>
+                <span class="wf-node"><i class="wf-dot"></i><span data-i18n="mini.shop">فروشگاه</span></span>
                 <span class="wf-link"></span>
-                <span class="wf-node wf-node--core"><i class="wf-dot"></i>اتوماسیون</span>
+                <span class="wf-node wf-node--core"><i class="wf-dot"></i><span data-i18n="mini.auto">اتوماسیون</span></span>
                 <span class="wf-link"></span>
-                <span class="wf-node wf-node--out"><i class="wf-dot"></i>پیام</span>
+                <span class="wf-node wf-node--out"><i class="wf-dot"></i><span data-i18n="mini.msg">پیام</span></span>
               </div>
             </div>
             <div class="svc-body">
               <div class="svc-head">
                 <span class="svc-icon"><svg class="ico" aria-hidden="true"><use href="#b-flow"/></svg></span>
-                <span class="row-num">۰۲</span>
+                <span class="row-num" data-num="02">۰۲</span>
               </div>
-              <h3>اتوماسیون کسب‌وکار</h3>
-              <p>کارهای تکراری را به سیستم بسپار. ثبت اطلاعات، پیگیری سفارش و انتقال داده بین ابزارها خودکار می‌شود.</p>
+              <h3 data-i18n="svc2.title">اتوماسیون کسب‌وکار</h3>
+              <p data-i18n="svc2.desc">کارهای تکراری را به سیستم بسپار. ثبت اطلاعات، پیگیری سفارش و انتقال داده بین ابزارها خودکار می‌شود.</p>
               <ul class="checks">
-                <li>انتقال خودکار اطلاعات</li>
-                <li>گزارش روزانه بدون کار دستی</li>
-                <li>پیگیری سفارش‌های باز</li>
+                <li data-i18n="svc2.i1">انتقال خودکار اطلاعات</li>
+                <li data-i18n="svc2.i2">گزارش روزانه بدون کار دستی</li>
+                <li data-i18n="svc2.i3">پیگیری سفارش‌های باز</li>
               </ul>
               <div class="svc-actions">
-                <a class="btn btn-sm btn-solid" href="#contact" data-contact="agent">مشاوره رایگان</a>
-                <a class="link-arrow" href="#work" data-view-project="store-agent">مشاهده نمونه اتوماسیون <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="btn btn-sm btn-solid" href="#contact" data-contact="agent" data-i18n="svc.cta">مشاوره رایگان</a>
+                <a class="link-arrow" href="#work" data-view-project="store-agent"><span data-i18n="svc2.link">مشاهده نمونه اتوماسیون</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
           </article>
@@ -444,26 +423,26 @@
           <article class="svc">
             <div class="svc-media svc-media--lilac" aria-hidden="true">
               <div class="mini-chat">
-                <span class="mc in">سلام، نوبت خالی دارید؟</span>
-                <span class="mc out">پنجشنبه ۱۶:۳۰ آزاد است. ثبت کنم؟</span>
+                <span class="mc in" data-i18n="mini.chat1">سلام، نوبت خالی دارید؟</span>
+                <span class="mc out" data-i18n="mini.chat2">پنجشنبه ۱۶:۳۰ آزاد است. ثبت کنم؟</span>
                 <span class="mc typing"><i></i><i></i><i></i></span>
               </div>
             </div>
             <div class="svc-body">
               <div class="svc-head">
                 <span class="svc-icon"><svg class="ico" aria-hidden="true"><use href="#b-bubble"/></svg></span>
-                <span class="row-num">۰۳</span>
+                <span class="row-num" data-num="03">۰۳</span>
               </div>
-              <h3>دستیار هوشمند مشتریان</h3>
-              <p>مشتریانت را بدون انتظار طولانی پاسخ بده. یک دستیار برای سؤال‌های پرتکرار، معرفی خدمات و ثبت درخواست.</p>
+              <h3 data-i18n="svc3.title">دستیار هوشمند مشتریان</h3>
+              <p data-i18n="svc3.desc">مشتریانت را بدون انتظار طولانی پاسخ بده. یک دستیار برای سؤال‌های پرتکرار، معرفی خدمات و ثبت درخواست.</p>
               <ul class="checks">
-                <li>پاسخ فارسی و محاوره‌ای</li>
-                <li>ثبت نوبت و درخواست</li>
-                <li>ارجاع موارد پیچیده به خودت</li>
+                <li data-i18n="svc3.i1">پاسخ فارسی و محاوره‌ای</li>
+                <li data-i18n="svc3.i2">ثبت نوبت و درخواست</li>
+                <li data-i18n="svc3.i3">ارجاع موارد پیچیده به خودت</li>
               </ul>
               <div class="svc-actions">
-                <a class="btn btn-sm btn-solid" href="#contact" data-contact="chatbot">مشاوره رایگان</a>
-                <a class="link-arrow" href="#work" data-view-project="clinic-chat">مشاهده نمونه دستیار <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="btn btn-sm btn-solid" href="#contact" data-contact="chatbot" data-i18n="svc.cta">مشاوره رایگان</a>
+                <a class="link-arrow" href="#work" data-view-project="clinic-chat"><span data-i18n="svc3.link">مشاهده نمونه دستیار</span> <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
             </div>
           </article>
@@ -471,38 +450,36 @@
       </div>
     </section>
 
-
     <section class="section section--mint" id="chooser">
       <div class="container">
         <div class="sec-head">
           <div>
-            <p class="sec-label"><span>۰۳</span>راهنما</p>
-            <h2>نمی‌دانی کدام راهکار برای کسب‌وکارت مناسب است؟</h2>
+            <p class="sec-label"><span data-num="03">۰۳</span><span data-i18n="choose.label">راهنما</span></p>
+            <h2 data-i18n="choose.title">نمی‌دانی کدام راهکار برای کسب‌وکارت مناسب است؟</h2>
           </div>
-          <p class="sec-sub">بگو کدام بخش از کارهایت بیشتر وقت می‌گیرد تا راهکار مناسب را پیدا کنیم.</p>
+          <p class="sec-sub" data-i18n="choose.sub">بگو کدام بخش از کارهایت بیشتر وقت می‌گیرد تا راهکار مناسب را پیدا کنیم.</p>
         </div>
 
         <div class="chooser">
-          <div class="chooser-list" id="chooserOptions" role="group" aria-label="انتخاب مشکل"></div>
+          <div class="chooser-list" id="chooserOptions" role="group" aria-label="انتخاب مشکل" data-i18n-aria="aria.chooser"></div>
           <div class="chooser-out" id="chooserResult" role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>
 
-    <!-- ================= WORK ================= -->
     <section class="section" id="work">
       <div class="container">
         <div class="sec-head">
           <div>
-            <p class="sec-label"><span>۰۴</span>نمونه‌ها</p>
-            <h2>ببین این ابزارها در عمل چه کاری انجام می‌دهند.</h2>
+            <p class="sec-label"><span data-num="04">۰۴</span><span data-i18n="work.label">نمونه‌ها</span></p>
+            <h2 data-i18n="work.title">ببین این ابزارها در عمل چه کاری انجام می‌دهند.</h2>
           </div>
-          <p class="sec-sub">نمونه‌هایی از داشبوردها، سیستم‌های اتوماسیون و دستیارهای هوشمند که نشان می‌دهند چطور می‌توان یک مشکل واقعی کسب‌وکار را حل کرد.</p>
+          <p class="sec-sub" data-i18n="work.sub">نمونه‌هایی از داشبوردها، سیستم‌های اتوماسیون و دستیارهای هوشمند که نشان می‌دهند چطور می‌توان یک مشکل واقعی کسب‌وکار را حل کرد.</p>
         </div>
 
         <div class="work-frame">
           <div class="work-bar">
-            <div class="filters" id="portfolioFilters" role="group" aria-label="فیلتر نمونه‌ها"></div>
+            <div class="filters" id="portfolioFilters" role="group" aria-label="فیلتر نمونه‌ها" data-i18n-aria="aria.filters"></div>
             <p class="filter-count" id="portfolioCount" role="status" aria-live="polite"></p>
           </div>
 
@@ -518,99 +495,92 @@
           </div>
         </noscript>
 
-        <p class="demo-note">
-          <strong>نمونه‌های نمایشی:</strong> تمام داده‌های این پروژه‌ها ساختگی و برای نمایش قابلیت‌ها هستند؛
-          این نمونه‌ها پروژه مشتری واقعی نیستند. تصاویر، اسکرین‌شات محصولات متن‌باز Tabler، Chatwoot، n8n و Metabase هستند.
-        </p>
+        <p class="demo-note" data-i18n="work.demo"><strong>نمونه‌های نمایشی:</strong> تمام داده‌های این پروژه‌ها ساختگی و برای نمایش قابلیت‌ها هستند؛ این نمونه‌ها پروژه مشتری واقعی نیستند. تصاویر، اسکرین‌شات محصولات متن‌باز Tabler، Chatwoot، n8n و Metabase هستند.</p>
       </div>
     </section>
 
-    <!-- ================= PROCESS ================= -->
     <section class="section section--sky" id="process">
       <div class="container">
         <div class="sec-head">
           <div>
-            <p class="sec-label"><span>۰۵</span>فرآیند</p>
-            <h2>از یک مشکل ساده تا یک راهکار قابل استفاده.</h2>
+            <p class="sec-label"><span data-num="05">۰۵</span><span data-i18n="process.label">فرآیند</span></p>
+            <h2 data-i18n="process.title">از یک مشکل ساده تا یک راهکار قابل استفاده.</h2>
           </div>
-          <p class="sec-sub">برای شروع لازم نیست دقیقاً بدانی چه تکنولوژی یا ابزاری نیاز داری. ما از مسئله کسب‌وکارت شروع می‌کنیم.</p>
+          <p class="sec-sub" data-i18n="process.sub">برای شروع لازم نیست دقیقاً بدانی چه تکنولوژی یا ابزاری نیاز داری. ما از مسئله کسب‌وکارت شروع می‌کنیم.</p>
         </div>
 
         <ol class="steps">
           <li>
-            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-bubble"/></svg></span><span class="step-n">۰۱</span></div>
-            <h3>شناخت نیاز</h3><p>درباره فرایند فعلی، مشکلات و انتظاراتت صحبت می‌کنیم.</p>
+            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-bubble"/></svg></span><span class="step-n" data-num="01">۰۱</span></div>
+            <h3 data-i18n="process.s1t">شناخت نیاز</h3><p data-i18n="process.s1d">درباره فرایند فعلی، مشکلات و انتظاراتت صحبت می‌کنیم.</p>
           </li>
           <li>
-            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-dashboard"/></svg></span><span class="step-n">۰۲</span></div>
-            <h3>طراحی راهکار</h3><p>راهکار، هزینه، زمان و محدوده پروژه را مشخص می‌کنیم.</p>
+            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-dashboard"/></svg></span><span class="step-n" data-num="02">۰۲</span></div>
+            <h3 data-i18n="process.s2t">طراحی راهکار</h3><p data-i18n="process.s2d">راهکار، هزینه، زمان و محدوده پروژه را مشخص می‌کنیم.</p>
           </li>
           <li>
-            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-code"/></svg></span><span class="step-n">۰۳</span></div>
-            <h3>توسعه و تست</h3><p>ابزار را می‌سازیم و در شرایط واقعی آزمایش می‌کنیم.</p>
+            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-code"/></svg></span><span class="step-n" data-num="03">۰۳</span></div>
+            <h3 data-i18n="process.s3t">توسعه و تست</h3><p data-i18n="process.s3d">ابزار را می‌سازیم و در شرایط واقعی آزمایش می‌کنیم.</p>
           </li>
           <li>
-            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-headset"/></svg></span><span class="step-n">۰۴</span></div>
-            <h3>تحویل و پشتیبانی</h3><p>راهکار را تحویل می‌دهیم، آموزش می‌دهیم و همراهت می‌مانیم.</p>
+            <div class="step-top"><span class="step-icon"><svg class="ico" aria-hidden="true"><use href="#b-headset"/></svg></span><span class="step-n" data-num="04">۰۴</span></div>
+            <h3 data-i18n="process.s4t">تحویل و پشتیبانی</h3><p data-i18n="process.s4d">راهکار را تحویل می‌دهیم، آموزش می‌دهیم و همراهت می‌مانیم.</p>
           </li>
         </ol>
 
         <div class="steps-cta">
-          <a class="btn btn-solid" href="#contact" data-contact="general">شروع یک گفت‌وگوی ۲۰ دقیقه‌ای</a>
-          <span>رایگان و بدون تعهد</span>
+          <a class="btn btn-solid" href="#contact" data-contact="general" data-i18n="process.cta">شروع یک گفت‌وگوی ۲۰ دقیقه‌ای</a>
+          <span data-i18n="process.hint">رایگان و بدون تعهد</span>
         </div>
       </div>
     </section>
 
-    <!-- ================= WHY ================= -->
     <section class="section section--butter" id="why">
       <div class="container">
         <div class="sec-head">
           <div>
-            <p class="sec-label"><span>۰۶</span>چرا هوش‌یار</p>
-            <h2>راهکارهایی که واقعاً کار می‌کنند.</h2>
+            <p class="sec-label"><span data-num="06">۰۶</span><span data-i18n="why.label">چرا هوش‌یار</span></p>
+            <h2 data-i18n="why.title">راهکارهایی که واقعاً کار می‌کنند.</h2>
           </div>
-          <p class="sec-sub">نه صرفاً تکنولوژی‌هایی که جذاب به نظر می‌رسند. این پنج چیز، معیار ما در هر پروژه است.</p>
+          <p class="sec-sub" data-i18n="why.sub">نه صرفاً تکنولوژی‌هایی که جذاب به نظر می‌رسند. این پنج چیز، معیار ما در هر پروژه است.</p>
         </div>
 
         <ul class="why-grid">
           <li>
-            <div class="why-top"><span class="why-icon why-icon--mint"><svg class="ico" aria-hidden="true"><use href="#b-wrench"/></svg></span><span class="why-num">۰۱</span></div>
-            <h3>کاربردی بودن</h3><p>مسئله واقعی حل می‌شود، نه نمایش تکنولوژی.</p>
+            <div class="why-top"><span class="why-icon why-icon--mint"><svg class="ico" aria-hidden="true"><use href="#b-wrench"/></svg></span><span class="why-num" data-num="01">۰۱</span></div>
+            <h3 data-i18n="why.1t">کاربردی بودن</h3><p data-i18n="why.1d">مسئله واقعی حل می‌شود، نه نمایش تکنولوژی.</p>
           </li>
           <li>
-            <div class="why-top"><span class="why-icon why-icon--sky"><svg class="ico" aria-hidden="true"><use href="#b-leaf"/></svg></span><span class="why-num">۰۲</span></div>
-            <h3>سادگی</h3><p>بدون نیاز به دانش فنی؛ آموزش هم بخشی از تحویل است.</p>
+            <div class="why-top"><span class="why-icon why-icon--sky"><svg class="ico" aria-hidden="true"><use href="#b-leaf"/></svg></span><span class="why-num" data-num="02">۰۲</span></div>
+            <h3 data-i18n="why.2t">سادگی</h3><p data-i18n="why.2d">بدون نیاز به دانش فنی؛ آموزش هم بخشی از تحویل است.</p>
           </li>
           <li>
-            <div class="why-top"><span class="why-icon why-icon--lilac"><svg class="ico" aria-hidden="true"><use href="#b-eye"/></svg></span><span class="why-num">۰۳</span></div>
-            <h3>شفافیت</h3><p>هزینه، زمان و محدودیت‌ها از اول مشخص است.</p>
+            <div class="why-top"><span class="why-icon why-icon--lilac"><svg class="ico" aria-hidden="true"><use href="#b-eye"/></svg></span><span class="why-num" data-num="03">۰۳</span></div>
+            <h3 data-i18n="why.3t">شفافیت</h3><p data-i18n="why.3d">هزینه، زمان و محدودیت‌ها از اول مشخص است.</p>
           </li>
           <li>
-            <div class="why-top"><span class="why-icon why-icon--butter"><svg class="ico" aria-hidden="true"><use href="#b-sliders"/></svg></span><span class="why-num">۰۴</span></div>
-            <h3>متناسب‌سازی</h3><p>راهکار متناسب با نیاز هر کسب‌وکار، نه یک نسخه برای همه.</p>
+            <div class="why-top"><span class="why-icon why-icon--butter"><svg class="ico" aria-hidden="true"><use href="#b-sliders"/></svg></span><span class="why-num" data-num="04">۰۴</span></div>
+            <h3 data-i18n="why.4t">متناسب‌سازی</h3><p data-i18n="why.4d">راهکار متناسب با نیاز هر کسب‌وکار، نه یک نسخه برای همه.</p>
           </li>
           <li>
-            <div class="why-top"><span class="why-icon why-icon--peach"><svg class="ico" aria-hidden="true"><use href="#b-headset"/></svg></span><span class="why-num">۰۵</span></div>
-            <h3>پشتیبانی</h3><p>همراهی بعد از تحویل، طبق چیزی که توافق کرده‌ایم.</p>
+            <div class="why-top"><span class="why-icon why-icon--peach"><svg class="ico" aria-hidden="true"><use href="#b-headset"/></svg></span><span class="why-num" data-num="05">۰۵</span></div>
+            <h3 data-i18n="why.5t">پشتیبانی</h3><p data-i18n="why.5d">همراهی بعد از تحویل، طبق چیزی که توافق کرده‌ایم.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ================= FAQ ================= -->
     <section class="section" id="faq">
       <div class="container faq-wrap">
         <div class="faq-side">
-          <p class="sec-label"><span>۰۷</span>پرسش‌ها</p>
-          <h2>سؤال‌هایی که قبل از شروع می‌پرسی</h2>
-          <p class="sec-sub">اگر جوابت اینجا نبود، در واتساپ یا تلگرام بپرس. همان روز جواب می‌دهیم.</p>
+          <p class="sec-label"><span data-num="07">۰۷</span><span data-i18n="faq.label">پرسش‌ها</span></p>
+          <h2 data-i18n="faq.title">سؤال‌هایی که قبل از شروع می‌پرسی</h2>
+          <p class="sec-sub" data-i18n="faq.sub">اگر جوابت اینجا نبود، در واتساپ یا تلگرام بپرس. همان روز جواب می‌دهیم.</p>
         </div>
         <div class="faq-list" id="faqList"></div>
       </div>
     </section>
 
-    <!-- ================= FINAL CTA ================= -->
     <section class="contact" id="contact">
       <svg class="cta-lines" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
         <path d="M-40 330C160 300 210 210 380 240s220 90 380 40 230-110 480-90"/>
@@ -621,28 +591,25 @@
 
       <div class="container contact-grid">
         <div>
-          <p class="contact-label">قدم اول</p>
-          <h2>یک کار کمتر، یک قدم به رشد نزدیک‌تر.</h2>
-          <p class="contact-sub">
-            شاید بخشی از کارهای روزانه کسب‌وکارت بتواند ساده‌تر انجام شود. بیا درباره‌اش صحبت کنیم؛
-            در یک گفت‌وگوی کوتاه نیازت را بررسی می‌کنیم و اگر راهکار مناسبی داشته باشیم، پیشنهاد می‌دهیم.
-          </p>
-          <p class="contact-badge">مشاوره رایگان ۲۰ دقیقه‌ای · بدون تعهد</p>
+          <p class="contact-label" data-i18n="contact.label">قدم اول</p>
+          <h2 data-i18n="contact.title">یک کار کمتر، یک قدم به رشد نزدیک‌تر.</h2>
+          <p class="contact-sub" data-i18n="contact.sub">شاید بخشی از کارهای روزانه کسب‌وکارت بتواند ساده‌تر انجام شود. بیا درباره‌اش صحبت کنیم؛ در یک گفت‌وگوی کوتاه نیازت را بررسی می‌کنیم و اگر راهکار مناسبی داشته باشیم، پیشنهاد می‌دهیم.</p>
+          <p class="contact-badge" data-i18n="contact.badge">مشاوره رایگان ۲۰ دقیقه‌ای · بدون تعهد</p>
         </div>
         <div class="contact-list">
-          <a class="contact-row" data-ch="whatsapp" href="https://wa.me/989120000000">
+          <a class="contact-row" data-ch="whatsapp" href="https://wa.me/989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
-            <span><b>واتساپ</b><small>پیام آماده است، فقط بفرست</small></span>
+            <span><b data-i18n="ch.wa">واتساپ</b><small data-i18n="contact.waS">پیام آماده است، فقط بفرست</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
-          <a class="contact-row" data-ch="telegram" href="https://t.me/hooshyar_demo">
+          <a class="contact-row" data-ch="telegram" href="https://t.me/+989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>
-            <span><b>تلگرام</b><small>پیام مستقیم به ما</small></span>
+            <span><b data-i18n="ch.tg">تلگرام</b><small data-i18n="contact.tgS">پیام مستقیم به ما</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
-          <a class="contact-row" data-ch="bale" href="https://ble.ir/hooshyar_demo">
+          <a class="contact-row" data-ch="bale" href="https://ble.ir/+989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg>
-            <span><b>بله</b><small>برای کسانی که بله را ترجیح می‌دهند</small></span>
+            <span><b data-i18n="ch.bale">بله</b><small data-i18n="contact.baleS">برای کسانی که بله را ترجیح می‌دهند</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </div>
@@ -653,30 +620,30 @@
   <footer class="footer">
     <div class="container footer-top">
       <div class="footer-brand">
-        <span class="brand-mark">هوش‌یار<span class="brand-dot">.</span></span>
-        <p>هوش‌یار؛ ابزارهای هوشمند برای کسب‌وکارهای کوچک. ما فناوری را به راهکارهای ساده و کاربردی تبدیل می‌کنیم تا زمان کمتری صرف کارهای تکراری شود و تصمیم‌ها بر پایه اطلاعات دقیق‌تر باشند.</p>
-        <p class="footer-slogan">ماشین کار می‌کند؛ تو تصمیم می‌گیری.</p>
+        <span class="brand-mark" data-i18n="brand.mark">هوش‌یار<span class="brand-dot">.</span></span>
+        <p data-i18n="footer.text">هوش‌یار؛ ابزارهای هوشمند برای کسب‌وکارهای کوچک. ما فناوری را به راهکارهای ساده و کاربردی تبدیل می‌کنیم تا زمان کمتری صرف کارهای تکراری شود و تصمیم‌ها بر پایه اطلاعات دقیق‌تر باشند.</p>
+        <p class="footer-slogan" data-i18n="footer.slogan">ماشین کار می‌کند؛ تو تصمیم می‌گیری.</p>
       </div>
-      <nav class="footer-links" aria-label="لینک‌ها">
-        <a href="#services">خدمات</a>
-        <a href="#work">نمونه‌کارها</a>
-        <a href="#process">فرآیند همکاری</a>
-        <a href="#faq">پرسش‌های متداول</a>
-        <a href="#contact">ارتباط با ما</a>
+      <nav class="footer-links" aria-label="لینک‌ها" data-i18n-aria="aria.footer">
+        <a href="#services" data-i18n="nav.services">خدمات</a>
+        <a href="#work" data-i18n="footer.work">نمونه‌کارها</a>
+        <a href="#process" data-i18n="footer.process">فرآیند همکاری</a>
+        <a href="#faq" data-i18n="footer.faq">پرسش‌های متداول</a>
+        <a href="#contact" data-i18n="footer.contact">ارتباط با ما</a>
       </nav>
       <div class="footer-ch">
-        <a data-ch="whatsapp" href="https://wa.me/989120000000">واتساپ</a>
-        <a data-ch="telegram" href="https://t.me/hooshyar_demo">تلگرام</a>
-        <a data-ch="bale" href="https://ble.ir/hooshyar_demo">بله</a>
+        <a data-ch="whatsapp" href="https://wa.me/989109612974" data-i18n="ch.wa">واتساپ</a>
+        <a data-ch="telegram" href="https://t.me/+989109612974" data-i18n="ch.tg">تلگرام</a>
+        <a data-ch="bale" href="https://ble.ir/+989109612974" data-i18n="ch.bale">بله</a>
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="year">۱۴۰۴</span> هوش‌یار — نمونه نمایشی</p>
-      <p>نمونه‌ها و اعداد ساختگی‌اند.</p>
+      <p>© <span id="year">۱۴۰۴</span> <span data-i18n="footer.demo">هوش‌یار — نمونه نمایشی</span></p>
+      <p data-i18n="footer.note2">نمونه‌ها و اعداد ساختگی‌اند.</p>
     </div>
   </footer>
 
-  <a class="fab" href="#contact" data-contact="general" aria-label="شروع گفت‌وگو">
+  <a class="fab" href="#contact" data-contact="general" aria-label="شروع گفت‌وگو" data-i18n-aria="ui.fab">
     <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
   </a>
 
@@ -684,10 +651,10 @@
     <div class="cdialog-inner">
       <div class="cdialog-head">
         <div>
-          <p class="cdialog-label">مشاوره رایگان ۲۰ دقیقه‌ای</p>
-          <h2 id="cdTitle">از کدام پیام‌رسان می‌نویسی؟</h2>
+          <p class="cdialog-label" data-i18n="dlg.label">مشاوره رایگان ۲۰ دقیقه‌ای</p>
+          <h2 id="cdTitle" data-i18n="dlg.title">از کدام پیام‌رسان می‌نویسی؟</h2>
         </div>
-        <button class="icon-btn" id="cdClose" type="button" aria-label="بستن">
+        <button class="icon-btn" id="cdClose" type="button" aria-label="بستن" data-i18n-aria="modal.close">
           <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
       </div>
@@ -696,14 +663,14 @@
         <p id="cdMsg"></p>
         <button class="btn btn-ghost btn-sm" id="cdCopy" type="button">
           <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
-          کپی پیام
+          <span id="cdCopyText" data-i18n="dlg.copy">کپی پیام</span>
         </button>
       </div>
 
       <div class="cdialog-channels">
-        <a data-open-ch="whatsapp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><b>واتساپ</b><small>پیام آماده ارسال می‌شود</small></a>
-        <a data-open-ch="telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><b>تلگرام</b><small>پیام بالا را بفرست</small></a>
-        <a data-open-ch="bale"><svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg><b>بله</b><small>پیام بالا را بفرست</small></a>
+        <a data-open-ch="whatsapp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><b data-i18n="ch.wa">واتساپ</b><small data-i18n="dlg.waS">پیام آماده ارسال می‌شود</small></a>
+        <a data-open-ch="telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><b data-i18n="ch.tg">تلگرام</b><small data-i18n="dlg.tgS">پیام بالا را بفرست</small></a>
+        <a data-open-ch="bale"><svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg><b data-i18n="ch.bale">بله</b><small data-i18n="dlg.baleS">پیام بالا را بفرست</small></a>
       </div>
     </div>
   </dialog>
@@ -712,24 +679,24 @@
     <div class="modal-inner">
       <div class="modal-head">
         <div>
-          <span class="modal-badge">نمونه نمایشی</span>
+          <span class="modal-badge" data-i18n="modal.badge">نمونه نمایشی</span>
           <h2 id="modalTitle"></h2>
           <p class="modal-biz" id="modalBiz"></p>
         </div>
-        <button class="icon-btn" id="modalClose" type="button" aria-label="بستن">
+        <button class="icon-btn" id="modalClose" type="button" aria-label="بستن" data-i18n-aria="modal.close">
           <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
       </div>
       <div class="modal-visual" id="modalVisual"></div>
       <div class="modal-body" id="modalBody"></div>
       <div class="modal-foot">
-        <a class="btn btn-solid" id="modalCta" href="#contact">مشاوره رایگان ۲۰ دقیقه‌ای</a>
-        <button class="btn btn-ghost" id="modalDismiss" type="button">بستن</button>
+        <a class="btn btn-solid" id="modalCta" href="#contact" data-i18n="modal.cta">مشاوره رایگان ۲۰ دقیقه‌ای</a>
+        <button class="btn btn-ghost" id="modalDismiss" type="button" data-i18n="modal.close">بستن</button>
       </div>
     </div>
   </dialog>
 
-  <script src="assets/js/content.js?v=6"></script>
-  <script src="assets/js/main.js?v=6"></script>
+  <script src="assets/js/content.js?v=8"></script>
+  <script src="assets/js/main.js?v=8"></script>
 </body>
 </html>

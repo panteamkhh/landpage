@@ -38,25 +38,31 @@ git push -u origin main
 
 ## کانال‌های تماس
 
-در `assets/js/content.js`:
+در `assets/js/content.js` بخش `SITE.channels`:
 
 ```js
 channels: {
-  whatsapp: { handle: "989120000000", label: "واتساپ", display: "۰۹۱۲ ۰۰۰ ۰۰۰۰" },
-  telegram: { handle: "hooshyar_demo", label: "تلگرام" },
-  bale:     { handle: "hooshyar_demo", label: "بله" },
+  whatsapp: { phone: "989109612974", display: "+98 910 961 2974" },
+  telegram: { phone: "989109612974", username: "" },
+  bale:     { phone: "989109612974", username: "" },
 }
 ```
 
-- **واتساپ:** شماره با کد کشور، بدون `+` و بدون صفر. پیام پیشنهادی خودکار پر می‌شود.
-- **تلگرام:** نام کاربری بدون `@` → `https://t.me/USERNAME`
-- **بله:** نام کاربری بدون `@` → `https://ble.ir/USERNAME`
+- **واتساپ:** `https://wa.me/NUMBER?text=...` — پیام پیشنهادی خودکار پر می‌شود.
+- **تلگرام:** اگر `username` بدهید → `https://t.me/USERNAME`؛ وگرنه لینک بر پایه شماره: `https://t.me/+NUMBER`.
+- **بله:** اگر `username` بدهید → `https://ble.ir/USERNAME`؛ وگرنه `https://ble.ir/+NUMBER`.
 
-پیام پیشنهادی هر موضوع در `messages` است (`general`، `agent`، `chatbot`، `analytics`).
-در دیالوگ «شروع گفت‌وگو» همان پیام با دکمه‌ی **کپی** در دسترس است تا در تلگرام یا بله
-هم بفرستید (این دو پیام‌رسان پر‌کردن خودکار پیام را پشتیبانی نمی‌کنند).
+> پیشنهاد: برای تلگرام و بله یک `username` بگذارید؛ لینک نام‌کاربری پایدارتر از لینک شماره است.
+> پیام پیشنهادی هر خدمت در `DATA.fa.messages` و `DATA.en.messages` است و در دیالوگ
+> «شروع گفت‌وگو» با دکمه‌ی کپی در دسترس است.
 
----
+## دو زبانه (فارسی / English)
+
+- کلید **فا / EN** در هدر؛ انتخاب در `localStorage` ذخیره می‌شود.
+- آدرس `?lang=en` (یا `?lang=fa`) زبان را مستقیم تنظیم می‌کند.
+- `dir` و `lang` صفحه، عنوان و توضیحات متا هم عوض می‌شوند.
+- متن‌های ثابت در `window.UI.fa` / `window.UI.en` و متن‌های پویا (نمونه‌ها، پرسش‌ها،
+  پیام‌ها، برچسب فیلترها) در `window.DATA.fa` / `window.DATA.en` داخل `content.js` هستند.
 
 ## شخصی‌سازی
 
