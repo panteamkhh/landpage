@@ -65,10 +65,15 @@
     if (c.username) return "https://ble.ir/" + String(c.username).replace(/^@/, "");
     return "https://ble.ir/+" + onlyDigits(c.phone);
   }
+  function mailtoUrl(subject, body) {
+    const addr = (CH.email && CH.email.address) || "";
+    return "mailto:" + addr + "?subject=" + encodeURIComponent(subject || "") + "&body=" + encodeURIComponent(body || "");
+  }
   function channelHref(ch, msg) {
     if (ch === "whatsapp") return waUrl(msg);
     if (ch === "telegram") return tgUrl();
     if (ch === "bale") return baleUrl();
+    if (ch === "email") return mailtoUrl(lang === "fa" ? "پیام از سایت هوش‌یار" : "Message from the Hooshyar website", msg);
     return "#contact";
   }
   function generalMsg() { return (C.messages && C.messages.general) || ""; }
@@ -470,6 +475,7 @@
       whatsapp: waUrl(summaryText),
       telegram: tgUrl(),
       bale: baleUrl(),
+      email: mailtoUrl((f.emailSubject || "") + formRef, summaryText),
     };
     if (formKicker) formKicker.textContent = f.kicker || "";
     if (formTitle) formTitle.textContent = f.resultTitle || "";
@@ -493,6 +499,7 @@
           resultChannelRow("whatsapp", "i-wa", staticText("ch.wa"), links.whatsapp, preferredChannel === "whatsapp") +
           resultChannelRow("telegram", "i-tg", staticText("ch.tg"), links.telegram, preferredChannel === "telegram") +
           resultChannelRow("bale", "i-bale", staticText("ch.bale"), links.bale, preferredChannel === "bale") +
+          resultChannelRow("email", "i-mail", staticText("ch.email"), links.email, preferredChannel === "email") +
         "</div>" +
         '<p class="fresult-toast" id="fToast" hidden>' + escapeHtml(f.copied || "") + "</p>" +
         '<button type="button" class="link-arrow frestart" id="fRestart">' + escapeHtml(f.restart || "") + "</button>" +
@@ -607,6 +614,12 @@
         : q.type === "checkbox" ? v.map(function (i) { return q.options[i]; })
         : v;
     });
+
+    payload.message = buildSummary();
+    payload.subject = (F().emailSubject || "") + formRef;
+    payload._subject = payload.subject;
+    payload._template = "table";
+    payload._captcha = "false";
 
     try {
       const log = JSON.parse(localStorage.getItem("hooshyar-forms") || "[]");
@@ -869,7 +882,7 @@
           return;
         }
         const send = e.target.closest("[data-send]");
-        if (send && send.getAttribute("data-send") !== "whatsapp") {
+        if (send && send.getAttribute("data-send") !== "whatsapp" && send.getAttribute("data-send") !== "email") {
           copyText(summaryText).then(showToast).catch(function () {});
         }
       });

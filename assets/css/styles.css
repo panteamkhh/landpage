@@ -1146,6 +1146,7 @@ img { max-width: 100%; display: block; }
 .contact-row[data-ch="whatsapp"] > .ico { color: #128c4b; }
 .contact-row[data-ch="telegram"] > .ico { color: #2678b8; }
 .contact-row[data-ch="bale"] > .ico { color: #0f8f7a; }
+.contact-row[data-ch="email"] > .ico { color: var(--coral-ink); }
 
 .contact-row span {
   display: flex;
@@ -3101,6 +3102,7 @@ html[dir="ltr"] .svc h3 { font-size: 1rem; }
 .fchan[data-send="whatsapp"] .ico { color: #128c4b; }
 .fchan[data-send="telegram"] .ico { color: #2678b8; }
 .fchan[data-send="bale"] .ico { color: #0f8f7a; }
+.fchan[data-send="email"] .ico { color: var(--coral-ink); }
 
 .fchan b {
   font-size: 12.5px;

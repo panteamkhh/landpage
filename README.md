@@ -45,12 +45,14 @@ channels: {
   whatsapp: { phone: "989109612974", display: "+98 910 961 2974" },
   telegram: { phone: "989109612974", username: "" },
   bale:     { phone: "989109612974", username: "" },
+  email:    { address: "pantea.mohamadkhani1999@gmail.com" },
 }
 ```
 
 - **واتساپ:** `https://wa.me/NUMBER?text=...` — پیام پیشنهادی خودکار پر می‌شود.
 - **تلگرام:** اگر `username` بدهید → `https://t.me/USERNAME`؛ وگرنه لینک بر پایه شماره: `https://t.me/+NUMBER`.
 - **بله:** اگر `username` بدهید → `https://ble.ir/USERNAME`؛ وگرنه `https://ble.ir/+NUMBER`.
+- **ایمیل:** `pantea.mohamadkhani1999@gmail.com` — هم به‌عنوان کانال تماس و هم برای دریافت فرم.
 
 > پیشنهاد: برای تلگرام و بله یک `username` بگذارید؛ لینک نام‌کاربری پایدارتر از لینک شماره است.
 > پیام پیشنهادی هر خدمت در `DATA.fa.messages` و `DATA.en.messages` است و در دیالوگ
@@ -90,11 +92,15 @@ channels: {
 سه لایه اطلاع‌رسانی:
 
 1. **پیام‌رسان:** پیام فرم مستقیم به واتساپ/تلگرام/بله‌ی شما می‌رسد و همان نوتیف معمول را می‌دهد.
-2. **وب‌هوک (اختیاری):** در `content.js`:
+2. **ایمیل (FormSubmit):** حالا این آدرس تنظیم شده است:
 
 ```js
-window.SITE.form = { endpoint: "https://..." };
+window.SITE.form = { endpoint: "https://formsubmit.co/ajax/pantea.mohamadkhani1999@gmail.com" };
 ```
+
+اولین ارسال یک **ایمیل فعال‌سازی** به همین نشانی می‌فرستد؛ یک‌بار روی لینک آن بزنید تا
+فرم‌ها از آن به بعد ایمیل شوند. می‌توانید این آدرس را با هر وب‌هوک دیگری (Formspree،
+Apps Script، Make/Zapier) عوض کنید.
 
 اگر آدرس بگذارید، هر ارسال به‌صورت JSON به آن POST می‌شود. با یک سرویس ساده
 (Formspree، Google Apps Script، Make/Zapier یا یک بات تلگرام) می‌توانید ایمیل یا

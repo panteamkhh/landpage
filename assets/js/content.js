@@ -10,10 +10,11 @@ window.SITE = {
     /* برای تلگرام و بله می‌توانید username بگذارید؛ اگر نبود، لینک بر اساس شماره ساخته می‌شود */
     telegram: { phone: "989109612974", username: "" },
     bale: { phone: "989109612974", username: "" },
+    email: { address: "pantea.mohamadkhani1999@gmail.com" },
   },
 };
 
-window.SITE.form = { endpoint: "" };
+window.SITE.form = { endpoint: "https://formsubmit.co/ajax/pantea.mohamadkhani1999@gmail.com" };
 
 /* --- متن‌های ثابت رابط (data-i18n) ------------------------ */
 window.UI = {
@@ -53,6 +54,7 @@ window.UI = {
     "ch.wa": "واتساپ",
     "ch.tg": "تلگرام",
     "ch.bale": "بله",
+    "ch.email": "ایمیل",
     "hero.f1v": "۲۰ دقیقه",
     "hero.f1l": "مشاوره رایگان",
     "hero.f2v": "بدون دانش فنی",
@@ -156,6 +158,7 @@ window.UI = {
     "contact.waS": "فرم را پر کن، بعد در واتساپ بفرست",
     "contact.tgS": "فرم را پر کن، بعد در تلگرام بفرست",
     "contact.baleS": "فرم را پر کن، بعد در بله بفرست",
+    "contact.emailS": "فرم را پر کن و با ایمیل بفرست",
     "footer.text": "هوش‌یار؛ ابزارهای هوشمند برای کسب‌وکارهای کوچک. ما فناوری را به راهکارهای ساده و کاربردی تبدیل می‌کنیم تا زمان کمتری صرف کارهای تکراری شود و تصمیم‌ها بر پایه اطلاعات دقیق‌تر باشند.",
     "footer.slogan": "ماشین کار می‌کند؛ تو تصمیم می‌گیری.",
     "footer.work": "نمونه‌کارها",
@@ -213,6 +216,7 @@ window.UI = {
     "ch.wa": "WhatsApp",
     "ch.tg": "Telegram",
     "ch.bale": "Bale",
+    "ch.email": "Email",
     "hero.f1v": "20 minutes",
     "hero.f1l": "Free consultation",
     "hero.f2v": "No tech skills",
@@ -316,6 +320,7 @@ window.UI = {
     "contact.waS": "Fill the form, then send on WhatsApp",
     "contact.tgS": "Fill the form, then send on Telegram",
     "contact.baleS": "Fill the form, then send on Bale",
+    "contact.emailS": "Fill the form and send by email",
     "footer.text": "Hooshyar; smart tools for small businesses. We turn technology into simple, practical solutions so less time goes into repetitive work and decisions rest on clearer data.",
     "footer.slogan": "The machine works; you decide.",
     "footer.work": "Work",
@@ -444,6 +449,7 @@ window.DATA = {
       fromSite: "از سایت هوش‌یار",
       newLabel: "فرم مشاوره جدید",
       interest: "موضوع درخواست",
+      emailSubject: "فرم مشاوره — ",
       q: {
         type: { label: "نوع کسب‌وکار", type: "radio", required: true, options: ["فروشگاه / خرده‌فروشی", "سالن زیبایی / آرایشگاه", "کافه / رستوران", "کلینیک / مطب", "فروشگاه اینترنتی", "کسب‌وکار خدماتی", "دیگر"] },
         size: { label: "چند نفر در کسب‌وکار کار می‌کنند؟", type: "radio", options: ["فقط خودم", "۲ تا ۵ نفر", "۶ تا ۲۰ نفر", "بیشتر از ۲۰ نفر"] },
@@ -586,6 +592,7 @@ window.DATA = {
       fromSite: "From the Hooshyar website",
       newLabel: "New consultation request",
       interest: "Topic",
+      emailSubject: "Consultation form — ",
       q: {
         type: { label: "Business type", type: "radio", required: true, options: ["Shop / retail", "Beauty salon / barbershop", "Cafe / restaurant", "Clinic / practice", "Online store", "Service business", "Other"] },
         size: { label: "How many people work in the business?", type: "radio", options: ["Just me", "2 to 5", "6 to 20", "More than 20"] },
