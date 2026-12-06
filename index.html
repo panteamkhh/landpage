@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=8" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=9" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316151a'/%3E%3Cpath d='M10 22V10h2.6l6.8 7.4V10H22v12h-2.6l-6.8-7.4V22H10z' fill='%23faf7f0'/%3E%3Ccircle cx='24' cy='24' r='1.6' fill='%23ff7a5c'/%3E%3C/svg%3E" />
 </head>
 <body>
@@ -204,13 +204,13 @@
           <p class="hero-note" data-i18n="hero.note">ببینیم کدام بخش از کار کسب‌وکارت را می‌توان ساده‌تر کرد.</p>
 
           <div class="channels" aria-label="راه‌های تماس" data-i18n-aria="aria.channels">
-            <a class="ch" data-ch="whatsapp" href="https://wa.me/989109612974">
+            <a class="ch" data-ch="whatsapp" data-contact="general" data-channel="whatsapp" href="https://wa.me/989109612974">
               <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> <span data-i18n="ch.wa">واتساپ</span>
             </a>
-            <a class="ch" data-ch="telegram" href="https://t.me/+989109612974">
+            <a class="ch" data-ch="telegram" data-contact="general" data-channel="telegram" href="https://t.me/+989109612974">
               <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg> <span data-i18n="ch.tg">تلگرام</span>
             </a>
-            <a class="ch" data-ch="bale" href="https://ble.ir/+989109612974">
+            <a class="ch" data-ch="bale" data-contact="general" data-channel="bale" href="https://ble.ir/+989109612974">
               <svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg> <span data-i18n="ch.bale">بله</span>
             </a>
           </div>
@@ -597,17 +597,17 @@
           <p class="contact-badge" data-i18n="contact.badge">مشاوره رایگان ۲۰ دقیقه‌ای · بدون تعهد</p>
         </div>
         <div class="contact-list">
-          <a class="contact-row" data-ch="whatsapp" href="https://wa.me/989109612974">
+          <a class="contact-row" data-ch="whatsapp" data-contact="general" data-channel="whatsapp" href="https://wa.me/989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
             <span><b data-i18n="ch.wa">واتساپ</b><small data-i18n="contact.waS">پیام آماده است، فقط بفرست</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
-          <a class="contact-row" data-ch="telegram" href="https://t.me/+989109612974">
+          <a class="contact-row" data-ch="telegram" data-contact="general" data-channel="telegram" href="https://t.me/+989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>
             <span><b data-i18n="ch.tg">تلگرام</b><small data-i18n="contact.tgS">پیام مستقیم به ما</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
-          <a class="contact-row" data-ch="bale" href="https://ble.ir/+989109612974">
+          <a class="contact-row" data-ch="bale" data-contact="general" data-channel="bale" href="https://ble.ir/+989109612974">
             <svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg>
             <span><b data-i18n="ch.bale">بله</b><small data-i18n="contact.baleS">برای کسانی که بله را ترجیح می‌دهند</small></span>
             <svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg>
@@ -632,9 +632,9 @@
         <a href="#contact" data-i18n="footer.contact">ارتباط با ما</a>
       </nav>
       <div class="footer-ch">
-        <a data-ch="whatsapp" href="https://wa.me/989109612974" data-i18n="ch.wa">واتساپ</a>
-        <a data-ch="telegram" href="https://t.me/+989109612974" data-i18n="ch.tg">تلگرام</a>
-        <a data-ch="bale" href="https://ble.ir/+989109612974" data-i18n="ch.bale">بله</a>
+        <a data-ch="whatsapp" data-contact="general" data-channel="whatsapp" href="https://wa.me/989109612974" data-i18n="ch.wa">واتساپ</a>
+        <a data-ch="telegram" data-contact="general" data-channel="telegram" href="https://t.me/+989109612974" data-i18n="ch.tg">تلگرام</a>
+        <a data-ch="bale" data-contact="general" data-channel="bale" href="https://ble.ir/+989109612974" data-i18n="ch.bale">بله</a>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -643,34 +643,34 @@
     </div>
   </footer>
 
-  <a class="fab" href="#contact" data-contact="general" aria-label="شروع گفت‌وگو" data-i18n-aria="ui.fab">
+  <a class="fab" href="#contact" data-contact="general" aria-label="شروع گفت‌وگو" data-i18n-aria="fab">
     <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
   </a>
 
   <dialog class="cdialog" id="contactDialog" aria-labelledby="cdTitle">
-    <div class="cdialog-inner">
+    <div class="cform-inner">
       <div class="cdialog-head">
         <div>
-          <p class="cdialog-label" data-i18n="dlg.label">مشاوره رایگان ۲۰ دقیقه‌ای</p>
-          <h2 id="cdTitle" data-i18n="dlg.title">از کدام پیام‌رسان می‌نویسی؟</h2>
+          <p class="cdialog-label" id="cdKicker"></p>
+          <h2 id="cdTitle"></h2>
         </div>
         <button class="icon-btn" id="cdClose" type="button" aria-label="بستن" data-i18n-aria="modal.close">
           <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
       </div>
 
-      <div class="cdialog-msg">
-        <p id="cdMsg"></p>
-        <button class="btn btn-ghost btn-sm" id="cdCopy" type="button">
-          <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
-          <span id="cdCopyText" data-i18n="dlg.copy">کپی پیام</span>
-        </button>
+      <p class="cform-intro" id="formIntro"></p>
+
+      <div class="cform-progress">
+        <span id="formStep"></span>
+        <div class="cform-bar"><i id="formBar"></i></div>
       </div>
 
-      <div class="cdialog-channels">
-        <a data-open-ch="whatsapp"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><b data-i18n="ch.wa">واتساپ</b><small data-i18n="dlg.waS">پیام آماده ارسال می‌شود</small></a>
-        <a data-open-ch="telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><b data-i18n="ch.tg">تلگرام</b><small data-i18n="dlg.tgS">پیام بالا را بفرست</small></a>
-        <a data-open-ch="bale"><svg class="ico" aria-hidden="true"><use href="#i-bale"/></svg><b data-i18n="ch.bale">بله</b><small data-i18n="dlg.baleS">پیام بالا را بفرست</small></a>
+      <div class="cform-body" id="formBody"></div>
+
+      <div class="cform-foot">
+        <button class="btn btn-ghost" id="formBack" type="button"></button>
+        <button class="btn btn-solid" id="formNext" type="button"></button>
       </div>
     </div>
   </dialog>
@@ -696,7 +696,7 @@
     </div>
   </dialog>
 
-  <script src="assets/js/content.js?v=8"></script>
-  <script src="assets/js/main.js?v=8"></script>
+  <script src="assets/js/content.js?v=9"></script>
+  <script src="assets/js/main.js?v=9"></script>
 </body>
 </html>

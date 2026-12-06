@@ -2863,6 +2863,283 @@ html[dir="ltr"] .svc h3 { font-size: 1rem; }
   .lang-btn { padding: 6px 7px; font-size: 10px; }
 }
 
+/* ---------- فرم مشاوره ---------- */
+.cdialog {
+  width: min(580px, calc(100vw - 20px));
+  background: var(--paper);
+}
+
+.cform-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: 90dvh;
+  padding: 20px 20px 16px;
+}
+
+.cform-inner .cdialog-head {
+  position: static;
+  padding: 0 0 12px;
+  margin: 0;
+  background: none;
+  border: 0;
+  backdrop-filter: none;
+}
+
+.cform-intro {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.cform-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-block-end: 14px;
+}
+
+#formStep {
+  font-size: 10.5px;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.cform-bar {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.cform-bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--coral);
+  border-radius: 99px;
+  transition: width 0.3s var(--ease);
+}
+
+.cform-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-inline-end: 2px;
+}
+
+.cform-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block-start: 14px;
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--line);
+}
+
+.cform-foot .btn { flex: 1; }
+.cform-foot #formBack[hidden] { display: none; }
+
+.fq {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.fq-label {
+  display: block;
+  margin-block-end: 8px;
+  padding: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.req { color: var(--coral-ink); }
+
+.fq-opts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.fopt { position: relative; display: block; }
+
+.fopt input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.fopt span {
+  display: block;
+  padding: 9px 11px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: var(--white);
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  cursor: pointer;
+  transition: border-color 0.16s, background-color 0.16s, color 0.16s;
+}
+
+.fopt input:checked + span {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.fopt input:focus-visible + span {
+  outline: 2px solid var(--coral-ink);
+  outline-offset: 2px;
+}
+
+.f-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: var(--white);
+  font: inherit;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.f-input:focus {
+  border-color: var(--ink);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 122, 92, 0.18);
+}
+
+.f-input::placeholder { color: var(--muted-2); }
+
+.fq.is-invalid .f-input,
+.fq.is-invalid .fopt span { border-color: #b8321c; }
+
+.fq-error {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #a8321f;
+}
+
+/* نتیجه فرم */
+.fresult {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fsummary {
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: var(--white);
+  padding: 12px;
+}
+
+.fsummary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block-end: 8px;
+}
+
+.fsummary-head > span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.fsummary-text {
+  margin: 0;
+  max-height: 190px;
+  overflow: auto;
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--paper);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+  font-size: 11.5px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.cform-result-note {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.fchannels { display: grid; gap: 6px; }
+
+.fchan {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  padding: 11px 13px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: var(--white);
+  transition: border-color 0.18s, background-color 0.18s;
+}
+
+.fchan:hover { border-color: var(--ink); background: var(--paper); }
+.fchan.is-suggested { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+
+.fchan .ico { width: 20px; height: 20px; flex: none; color: var(--ink); }
+.fchan[data-send="whatsapp"] .ico { color: #128c4b; }
+.fchan[data-send="telegram"] .ico { color: #2678b8; }
+.fchan[data-send="bale"] .ico { color: #0f8f7a; }
+
+.fchan b {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.fchan-badge {
+  margin-inline-start: auto;
+  font-style: normal;
+  font-size: 9.5px;
+  color: var(--coral-ink);
+  border: 1px solid var(--coral);
+  border-radius: 99px;
+  padding: 1px 7px;
+  white-space: nowrap;
+}
+
+.fresult-toast {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1f7a4d;
+}
+
+.frestart {
+  align-self: flex-start;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .fq-opts { grid-template-columns: 1fr; }
+  .cform-inner { padding: 16px 14px 12px; }
+  .cform-inner .cdialog-head { padding-block-end: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
